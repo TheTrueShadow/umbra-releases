@@ -7,19 +7,37 @@ Origin built in, native vertical tabs, containers, userscripts and Firefox Sync.
 This repository hosts **release downloads only**. The source code is not
 published.
 
+## Encrypted downloads
+
+Release files are published as password-protected 7-Zip archives (AES-256,
+encrypted headers). The release password is shared separately in the Umbra
+Discord and is **not** stored in this repository. Without it the downloads
+cannot be opened.
+
 ## Download
 
 Grab the latest build from [Releases](../../releases/latest). Each release
-contains the Windows and Linux installers, portable archives, the Arch package
-and a `SHA256SUMS.txt` file.
+contains the encrypted Windows and Linux archives and a `SHA256SUMS.txt` file.
 
 | Platform | File | What it is |
 |---|---|---|
-| Windows | `Umbra-Setup-x64.exe` | Per-user installer (no administrator access needed) |
-| Windows | `umbra-win64-153.8.0esr.zip` | Portable build; unzip and run `Umbra.cmd` |
-| Arch / CachyOS | `Umbra-Installer-linux-x86_64.run` | Per-user installer with a desktop entry |
-| Arch / CachyOS | `umbra-linux64-153.8.0esr.tar.gz` | Portable build; extract and run `umbra` |
-| Arch / CachyOS | `umbra-browser-153.8.0esr.1.0.1-1-x86_64.pkg.tar.zst` | pacman package |
+| Windows | `Umbra-Setup-x64.exe.7z` | Per-user installer (no administrator access needed) |
+| Windows | `umbra-win64-153.8.0esr.zip.7z` | Portable build; unzip and run `Umbra.cmd` |
+| Arch / CachyOS | `Umbra-Installer-linux-x86_64.run.7z` | Per-user installer with a desktop entry |
+| Arch / CachyOS | `umbra-linux64-153.8.0esr.tar.gz.7z` | Portable build; extract and run `umbra` |
+| Arch / CachyOS | `umbra-browser-153.8.0esr.1.0.1-1-x86_64.pkg.tar.zst.7z` | pacman package |
+
+## Decrypt
+
+Install [7-Zip](https://7-zip.org/), then extract the archive you downloaded:
+
+```bash
+7z x Umbra-Setup-x64.exe.7z
+```
+
+Enter the release password when prompted. On Windows you can also right-click
+the archive and choose **7-Zip → Extract Here**. Linux users need `7z`
+(`p7zip`/`7zip` package).
 
 ## Install
 
@@ -52,7 +70,7 @@ sudo pacman -U umbra-browser-153.8.0esr.1.0.1-1-x86_64.pkg.tar.zst
 
 ## Verify the download
 
-Every release includes `SHA256SUMS.txt`:
+After extracting, compare the files with `SHA256SUMS.txt`:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
@@ -76,6 +94,8 @@ Settings → Tabs and browsing → Performance.
 
 - Builds are unsigned. Windows SmartScreen or Defender may warn on first launch;
   allow the file if you trust the download.
+- The release password is required to extract any download. Keep it safe; the
+  archives cannot be recovered without it.
 - After updating an existing profile, fully quit and reopen Umbra twice so
   uBlock Origin refreshes its cached managed settings.
 - Umbra Toolkit and FMHY SafeGuard can be removed from `about:addons`. Use
