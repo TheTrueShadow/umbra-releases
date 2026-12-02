@@ -29,15 +29,16 @@ contains the encrypted Windows and Linux archives and a `SHA256SUMS.txt` file.
 
 ## Decrypt
 
-Install [7-Zip](https://7-zip.org/), then extract the archive you downloaded:
+Install [7-Zip](https://7-zip.org/) or [WinRAR](https://www.win-rar.com/download.html),
+then extract the archive you downloaded. With 7-Zip:
 
 ```bash
 7z x Umbra-Setup-x64.exe.7z
 ```
 
-Enter the release password when prompted. On Windows you can also right-click
-the archive and choose **7-Zip → Extract Here**. Linux users need `7z`
-(`p7zip`/`7zip` package).
+With WinRAR, right-click the archive and choose **Extract Here** (or **Extract
+to…**). Enter the release password when prompted. Linux users need `7z`
+(`p7zip`/`7zip` package); WinRAR is Windows-only.
 
 ## Install
 
