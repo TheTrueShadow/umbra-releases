@@ -1,7 +1,7 @@
 # Umbra
 
 Umbra is a private, AMOLED-dark Firefox-based browser for Windows and Arch Linux,
-built on **Firefox ESR 153.8.0esr** with Manifest V2 extension support, uBlock
+built on **Firefox ESR 153.9.0esr** with Manifest V2 extension support, uBlock
 Origin built in, native vertical tabs, containers, userscripts and Firefox Sync.
 
 This repository hosts **release downloads only**. The source code is not
@@ -22,10 +22,10 @@ contains the encrypted Windows and Linux archives and a `SHA256SUMS.txt` file.
 | Platform | File | What it is |
 |---|---|---|
 | Windows | `Umbra-Setup-x64.exe.7z` | Per-user installer (no administrator access needed) |
-| Windows | `umbra-win64-153.8.0esr.zip.7z` | Portable build; unzip and run `Umbra.cmd` |
+| Windows | `umbra-win64-153.9.0esr.zip.7z` | Portable build; unzip and run `Umbra.cmd` |
 | Arch / CachyOS | `Umbra-Installer-linux-x86_64.run.7z` | Per-user installer with a desktop entry |
-| Arch / CachyOS | `umbra-linux64-153.8.0esr.tar.gz.7z` | Portable build; extract and run `umbra` |
-| Arch / CachyOS | `umbra-browser-153.8.0esr.1.0.1-1-x86_64.pkg.tar.zst.7z` | pacman package |
+| Arch / CachyOS | `umbra-linux64-153.9.0esr.tar.gz.7z` | Portable build; extract and run `umbra` |
+| Arch / CachyOS | `umbra-browser-153.9.0esr.1.0.2-1-x86_64.pkg.tar.zst.7z` | pacman package |
 
 ## Decrypt
 
@@ -66,7 +66,7 @@ Remove it with `./Umbra-Installer-linux-x86_64.run --uninstall`; the profile in
 Or install the package:
 
 ```bash
-sudo pacman -U umbra-browser-153.8.0esr.1.0.1-1-x86_64.pkg.tar.zst
+sudo pacman -U umbra-browser-153.9.0esr.1.0.2-1-x86_64.pkg.tar.zst
 ```
 
 ## Verify the download
