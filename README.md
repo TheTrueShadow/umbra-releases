@@ -30,7 +30,7 @@ contains the encrypted Windows and Linux archives for both editions and a
 | Windows | `umbra-win64-153.9.0esr.zip.7z` | Portable build; unzip and run `Umbra.cmd` |
 | Arch / CachyOS | `Umbra-Installer-linux-x86_64.run.7z` | Per-user installer with a desktop entry |
 | Arch / CachyOS | `umbra-linux64-153.9.0esr.tar.gz.7z` | Portable build; extract and run `umbra` |
-| Arch / CachyOS | `umbra-browser-153.9.0esr.2.0.0-1-x86_64.pkg.tar.zst.7z` | pacman package |
+| Arch / CachyOS | `umbra-browser-153.9.0esr.2.0.1-1-x86_64.pkg.tar.zst.7z` | pacman package |
 
 ### Umbra Plus (Shields Plus)
 
@@ -43,7 +43,7 @@ Linux package, so it can be installed beside standard Umbra.
 | Windows | `umbra-plus-win64-153.9.0esr.zip.7z` | Portable build; unzip and run `Umbra Plus.cmd` |
 | Arch / CachyOS | `Umbra-Plus-Installer-linux-x86_64.run.7z` | Per-user installer with a desktop entry |
 | Arch / CachyOS | `umbra-plus-linux64-153.9.0esr.tar.gz.7z` | Portable build; extract and run `umbra` |
-| Arch / CachyOS | `umbra-plus-browser-153.9.0esr.2.0.0-1-x86_64.pkg.tar.zst.7z` | pacman package |
+| Arch / CachyOS | `umbra-plus-browser-153.9.0esr.2.0.1-1-x86_64.pkg.tar.zst.7z` | pacman package |
 
 ## Decrypt
 
@@ -94,7 +94,7 @@ Remove it with `./Umbra-Installer-linux-x86_64.run --uninstall`; the profile in
 Or install the package:
 
 ```bash
-sudo pacman -U umbra-browser-153.9.0esr.2.0.0-1-x86_64.pkg.tar.zst
+sudo pacman -U umbra-browser-153.9.0esr.2.0.1-1-x86_64.pkg.tar.zst
 ```
 
 ### Arch / CachyOS (Umbra Plus)
@@ -112,7 +112,7 @@ desktop entry. Remove it with
 Or install the package:
 
 ```bash
-sudo pacman -U umbra-plus-browser-153.9.0esr.2.0.0-1-x86_64.pkg.tar.zst
+sudo pacman -U umbra-plus-browser-153.9.0esr.2.0.1-1-x86_64.pkg.tar.zst
 ```
 
 ## Verify the download
